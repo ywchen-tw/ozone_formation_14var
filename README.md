@@ -1,0 +1,5 @@
+# ozone_formation_14var
+
+This repository is for the paper "Chen, Y. W., Medya, S., & Chen, Y. C. (2022). Investigating variable importance in ground-level ozone formation with supervised learning. Atmospheric Environment, 282, 119148. https://doi.org/10.1016/j.atmosenv.2022.119148" published in Atmospheric Environment. The code includes data processing, model training, evaluation, and visualization for analyzing the importance of various atmospheric variables in ground-level ozone formation using supervised learning techniques.
+
+The dataset used in this study is sourced from the Taiwan Environmental Protection Administration (EPA), the Central Weather Administration (CWA) and CMIP6 model outputs. The processed data are not included in this repository due to size constraints, but welcome to contact the author for access to the data.
