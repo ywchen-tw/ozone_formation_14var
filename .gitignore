@@ -33,3 +33,4 @@ dist/
 model_result/*
 *.out
 *.db
+fig/*
